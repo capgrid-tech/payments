@@ -33,7 +33,7 @@
   }
  ],
  "links": [],
- "modified": "2022-07-24 21:17:03.864719",
+ "modified": "2026-10-26 19:30:17.325185",
  "modified_by": "Administrator",
  "module": "Payments",
  "name": "Payment Gateway",
@@ -51,5 +51,6 @@
  "quick_entry": 1,
  "sort_field": "modified",
  "sort_order": "DESC",
- "states": []
+ "states": [],
+ "track_changes": 1
 }
